@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="robots" content="index, follow" />
+        <meta name="author" content="Author Name" />
+        <meta name="description" content="This an attempt for a calculator on vanilla js" />
+        <meta name="keywords" content="calculator, html, javascript, development" />
+        <meta name="theme-color" content="#000000" />
+        <!-- open graph protocol 👇 -->
+        <meta property="og:title" content="Page Title" />
+        <meta property="og:description" content="A description for social media." />
+        <meta property="og:image" content="link-to-image.jpg" />
+        <meta property="og:url" content="https://yourwebsite.com" />
+        <meta property="og:type" content="website" />
+        <meta property="og:locale" content="en_US" />
+        <!--    <a href="#main-content" class="skip-link">Skip to main content</a>-->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <title>Calculator</title>
+        <script id="root" src="script.js" defer></script>
+    </head>
+
+    <body>
+        <main id="mainContent" role="main">
+            <section id="main-section">
+                <form id="form" name="calculator">
+                    <fieldset>
+                        <legend>Calculator</legend>
+                        <label for="input"></label>
+                        <input type="number" name="calculation input" id="input" placeholder="enter here" />
+
+                        <section id="all=btn">
+                            <button type="button" id="clear" value="">c</button>
+                            <button type="button" id="all-clear" value="">ac</button>
+                            <button type="button" id="percentage" value="">%</button>
+                            <button type="button" id="plus" value="">+</button>
+                            <br />
+                            <button type="button" id="one" value=1>1</button>
+                            <button type="button" id="two" value="2">2</button>
+                            <button type="button" id="three" value="3">3</button>
+                            <button type="button" id="minus" value="">-</button>
+                            <br />
+                            <button type="button" id="four" value="4">4</button>
+                            <button type="button" id="five" value="5">5</button>
+                            <button type="button" id="six" value="6">6</button>
+                            <button type="button" id="divide" value="">/</button>
+                            <br />
+                            <button type="button" id="seven" value="7">7</button>
+                            <button type="button" id="eight" value="8">8</button>
+                            <button type="button" id="nine" value="9">9</button>
+                            <button type="button" id="multiply" value="">x</button>
+                            <br />
+                            <button type="button" id="zero" value="0">0</button>
+                            <button type="button" id="doubleZero" value="00">00</button>
+                            <button type="button" id="decimal" value="">.</button>
+                            <button type="button" id="equal" value="">=</button>
+                        </section>
+                    </fieldset>
+                </form>
+            </section>
+        </main>
+    </body>
+</html>
